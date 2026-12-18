@@ -1,25 +1,25 @@
 # 🛒 E-Commerce Sales Performance Analysis
 
-\<p align="center">
-&#x20; \<strong>SQL | MySQL | Business Analytics\</strong>
-\</p>
+<p align="center">
+  <strong>SQL | MySQL | Business Analytics</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Database-MySQL-blue?logo=mysql&logoColor=white](https://img.shields.io/badge/Database-MySQL-blue?logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Language-SQL-orange?logo=mysql&logoColor=white](https://img.shields.io/badge/Language-SQL-orange?logo=mysql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Tool-MySQL%20Workbench-blue](https://img.shields.io/badge/Tool-MySQL%20Workbench-blue)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Data%20Analytics-success](https://img.shields.io/badge/Project-Data%20Analytics-success)" />
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Database-MySQL-blue?logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Language-SQL-orange?logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tool-MySQL%20Workbench-blue" />
+  <img src="https://img.shields.io/badge/Project-Data%20Analytics-success" />
+</p>
 
 ---
 
 ## 📌 Project Overview
 
-**E-Commerce Sales Performance Analysis** is a SQL-based data analytics project designed to explore e-commerce sales, customer purchasing behavior, product performance, revenue trends, and profitability.
+**E-Commerce Sales Performance Analysis** is a SQL-based data analytics project focused on analyzing e-commerce sales, customer purchasing behavior, product performance, revenue trends, and profitability.
 
 Using **MySQL**, this project transforms raw transactional data into meaningful business insights through data validation, SQL queries, advanced analysis, and business reporting.
 
-🎯 **Main Goal:** Understand business performance and support data-driven decision-making using SQL.
+🎯 **Project Goal:** Analyze business performance and generate actionable insights using SQL.
 
 ---
 
@@ -44,18 +44,18 @@ Using **MySQL**, this project transforms raw transactional data into meaningful 
 
 The project aims to answer important business questions:
 
-| No. | Business Question                                      |
-| --- | ------------------------------------------------------ |
-| 01  | What is the overall revenue and profit?                |
-| 02  | Which product categories generate the highest revenue? |
-| 03  | Which products perform best and worst?                 |
-| 04  | How does revenue change month by month?                |
-| 05  | Which states generate the highest sales?               |
-| 06  | Who are the highest-value customers?                   |
-| 07  | Which payment method generates the most revenue?       |
-| 08  | How frequently do customers purchase?                  |
-| 09  | Which customers are at risk of being lost?             |
-| 10  | What are the major business opportunities?             |
+| No. | Business Question |
+|:---:|---|
+| 01 | What is the overall revenue and profit? |
+| 02 | Which product categories generate the highest revenue? |
+| 03 | Which products perform best and worst? |
+| 04 | How does revenue change month by month? |
+| 05 | Which states generate the highest sales? |
+| 06 | Who are the highest-value customers? |
+| 07 | Which payment method generates the most revenue? |
+| 08 | How frequently do customers purchase? |
+| 09 | Which customers are at risk of being lost? |
+| 10 | What are the major business opportunities? |
 
 ---
 
@@ -65,22 +65,22 @@ The project uses a synthetic e-commerce dataset representing an Indian online re
 
 ### Database Tables
 
-| Table Name    | Description                                                          |
-| ------------- | -------------------------------------------------------------------- |
-| `customers`   | Customer details, age, gender, city and state                        |
-| `products`    | Product names, categories, brands, cost and selling prices           |
-| `orders`      | Order dates, customer details, payment methods, discounts and status |
-| `order_items` | Purchased products, quantities and unit prices                       |
+| Table Name | Description |
+|---|---|
+| `customers` | Customer details, age, gender, city and state |
+| `products` | Product names, categories, brands, cost and selling prices |
+| `orders` | Order dates, customer details, payment methods, discounts and status |
+| `order_items` | Purchased products, quantities and unit prices |
 
-### Dataset Statistics
+### 📊 Dataset Statistics
 
-| Dataset     | Total Records |
-| ----------- | ------------: |
-| Customers   |        10,000 |
-| Products    |         1,000 |
-| Orders      |        50,000 |
-| Order Items |       102,559 |
-| **Total**   |   **163,559** |
+| Dataset | Total Records |
+|---|---:|
+| Customers | 10,000 |
+| Products | 1,000 |
+| Orders | 50,000 |
+| Order Items | 102,559 |
+| **Total** | **163,559** |
 
 ---
 
@@ -88,8 +88,10 @@ The project uses a synthetic e-commerce dataset representing an Indian online re
 
 Data quality checks were performed using SQL to identify inconsistencies and improve data reliability.
 
-\<details>
-\<summary>\<strong>🔍 Click to view data quality checks\</strong>\</summary>
+<details>
+<summary><strong>🔍 Click to view data quality checks</strong></summary>
+
+### Data Quality Checks
 
 - Duplicate customer identification
 - NULL value detection
@@ -100,19 +102,28 @@ Data quality checks were performed using SQL to identify inconsistencies and imp
 - Data consistency checks
 - Record count verification
 
-\</details>
+### Validation Activities
+
+- Duplicate record identification
+- NULL value handling
+- Data type verification
+- Referential integrity checks
+- Customer and order relationship validation
+- Product and order-item relationship validation
+
+</details>
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-| Technology      | Purpose                           |
-| --------------- | --------------------------------- |
-| MySQL           | Database management               |
-| SQL             | Data cleaning and analysis        |
-| MySQL Workbench | SQL query execution               |
-| Git             | Version control                   |
-| GitHub          | Project documentation and hosting |
+| Technology | Purpose |
+|---|---|
+| MySQL | Database management |
+| SQL | Data cleaning and analysis |
+| MySQL Workbench | SQL query execution |
+| Git | Version control |
+| GitHub | Project documentation and hosting |
 
 ---
 
@@ -120,18 +131,18 @@ Data quality checks were performed using SQL to identify inconsistencies and imp
 
 The project is divided into multiple SQL analysis modules.
 
-\<details open>
-\<summary>\<strong>01. Database Creation\</strong>\</summary>
+<details open>
+<summary><strong>01. Database Creation</strong></summary>
 
 - Database creation
 - Table creation
 - Primary and foreign key concepts
 - Data types and constraints
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>02. Basic Business Analysis\</strong>\</summary>
+<details>
+<summary><strong>02. Basic Business Analysis</strong></summary>
 
 - Total orders
 - Total customers
@@ -140,23 +151,23 @@ The project is divided into multiple SQL analysis modules.
 - Basic business KPIs
 - Aggregate calculations
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>03. Sales & Revenue Analysis\</strong>\</summary>
+<details>
+<summary><strong>03. Sales & Revenue Analysis</strong></summary>
 
 - Total revenue
 - Total profit
 - Profit margin
-- Average Order Value
+- Average Order Value (AOV)
 - Monthly revenue trends
 - Category-wise revenue
 - Yearly sales performance
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>04. Advanced SQL Analysis\</strong>\</summary>
+<details>
+<summary><strong>04. Advanced SQL Analysis</strong></summary>
 
 - Customer segmentation
 - RFM analysis
@@ -167,7 +178,7 @@ The project is divided into multiple SQL analysis modules.
 - Payment-method analysis
 - Advanced business insights
 
-\</details>
+</details>
 
 ---
 
@@ -175,42 +186,44 @@ The project is divided into multiple SQL analysis modules.
 
 The original dataset analysis produced the following results:
 
-| KPI                     | Business Result |
-| ----------------------- | --------------: |
-| 💰 Total Revenue        |       ₹78.47 Cr |
-| 📈 Total Profit         |       ₹23.45 Cr |
-| 📊 Profit Margin        |          29.88% |
-| 📦 Delivered Orders     |          28,683 |
-| 🛍️ Average Order Value |      ₹27,357.58 |
+| KPI | Business Result |
+|---|---:|
+| 💰 Total Revenue | ₹78.47 Cr |
+| 📈 Total Profit | ₹23.45 Cr |
+| 📊 Profit Margin | 29.88% |
+| 📦 Delivered Orders | 28,683 |
+| 🛍️ Average Order Value | ₹27,357.58 |
 
 ---
 
 ## 💡 Business Insights
 
-### 🏆 Category Performance
+### 🏆 1. Category Performance
 
-**Electronics** generated the highest revenue and profit, followed by Home & Kitchen and Sports.
+**Electronics** generated the highest revenue and profit among all product categories, followed by Home & Kitchen and Sports.
 
-### 🌍 Geographic Performance
+### 🌍 2. Geographic Performance
 
 **Gujarat** generated the highest revenue, followed by Kerala and Telangana.
 
-### 💳 Payment Performance
+### 💳 3. Payment Performance
 
 **UPI** generated the highest revenue among the available payment methods.
 
-### 👥 Customer Segmentation
+### 👥 4. Customer Segmentation
 
 RFM analysis identified the following customer segments:
 
-- Champions
-- Loyal Customers
-- Potential Loyalists
-- At Risk
-- Lost Customers
-- Others
+| Customer Segment | Description |
+|---|---|
+| Champions | Highest-value and most engaged customers |
+| Loyal Customers | Customers with consistent purchasing behavior |
+| Potential Loyalists | Customers with potential for long-term retention |
+| At Risk | Previously active customers with reduced engagement |
+| Lost Customers | Customers who have stopped purchasing |
+| Others | Remaining customer groups |
 
-### 🎯 Customer Demographics
+### 🎯 5. Customer Demographics
 
 The **36–45 age group** contributed the highest revenue among the analyzed age groups.
 
@@ -218,14 +231,14 @@ The **36–45 age group** contributed the highest revenue among the analyzed age
 
 ## 🚀 Business Recommendations
 
-| Business Area       | Recommendation                                    |
-| ------------------- | ------------------------------------------------- |
-| Product Strategy    | Prioritize high-performing Electronics products   |
-| Customer Retention  | Develop loyalty programs for Champions            |
+| Business Area | Recommendation |
+|---|---|
+| Product Strategy | Prioritize high-performing Electronics products |
+| Customer Retention | Develop loyalty programs for Champions |
 | Customer Engagement | Target At-Risk customers with retention campaigns |
-| Payment Strategy    | Improve the UPI payment experience                |
-| Geographic Strategy | Focus on Gujarat, Kerala and Telangana            |
-| Marketing Strategy  | Target the 36–45 age group with relevant offers   |
+| Payment Strategy | Improve the UPI payment experience |
+| Geographic Strategy | Focus on Gujarat, Kerala and Telangana |
+| Marketing Strategy | Target the 36–45 age group with relevant offers |
 
 ---
 
@@ -260,53 +273,66 @@ E-Commerce-Sales-Performance-Analysis/
 
 ## ⚙️ How to Run the Project
 
-**Step 1:** Clone the repository.
+### Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/mdsajidhussain0786/E-Commerce-Sales-Performance-Analysis.git
 ```
 
-**Step 2:** Open MySQL Workbench.
+### Step 2: Open MySQL Workbench
 
-**Step 3:** Create the database and execute:
+Open MySQL Workbench and connect to your MySQL Server.
 
-```text
-sql/1_create_table.sql
+### Step 3: Create Database and Tables
+
+Execute the following SQL file:
+
+```sql
+source sql/1_create_table.sql;
 ```
 
-**Step 4:** Import the raw or cleaned CSV datasets into their respective tables, following the table structure.
+Alternatively, open the SQL file in MySQL Workbench and execute its queries.
 
-**Step 5:** Execute the SQL analysis scripts in sequence:
+### Step 4: Import Dataset
+
+Import the raw or cleaned CSV datasets into their respective database tables according to the table structure.
+
+### Step 5: Execute SQL Analysis
+
+Run the following SQL files in sequence:
 
 1. `2_basic_business_analysis.sql`
 2. `3_sales_analysis.sql`
 3. `4_advanced_analysis.sql`
 
-**Step 6:** Explore the SQL outputs and business insights.
+### Step 6: Explore Business Insights
+
+Review the SQL query outputs to understand sales performance, customer behavior, product profitability, and business trends.
 
 ---
 
 ## 📚 SQL Concepts Covered
 
-\<details> \<summary>\<strong>📖 Click to explore SQL skills\</strong>\</summary>
+<details>
+<summary><strong>📖 Click to explore SQL skills</strong></summary>
 
-| SQL Category         | Concepts                                 |
-| -------------------- | ---------------------------------------- |
-| Basic SQL            | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT |
-| Filtering            | IN, BETWEEN, LIKE, AND, OR               |
-| Aggregation          | COUNT, SUM, AVG, MIN, MAX                |
-| Grouping             | GROUP BY, HAVING                         |
-| Joins                | INNER, LEFT, RIGHT, SELF JOIN            |
-| Subqueries           | Single-row, Multi-row, Correlated        |
-| CTEs                 | WITH Clause                              |
-| Window Functions     | ROW_NUMBER, RANK, DENSE_RANK             |
-| Analytical Functions | LAG, LEAD                                |
-| Conditional Logic    | CASE, COALESCE                           |
-| Database Management  | CREATE, ALTER, UPDATE                    |
-| Optimization         | Indexing and Query Optimization          |
-| Business Analytics   | RFM and Customer Segmentation            |
+| SQL Category | Concepts |
+|---|---|
+| Basic SQL | SELECT, WHERE, DISTINCT, ORDER BY, LIMIT |
+| Filtering | IN, BETWEEN, LIKE, AND, OR |
+| Aggregation | COUNT, SUM, AVG, MIN, MAX |
+| Grouping | GROUP BY, HAVING |
+| Joins | INNER JOIN, LEFT JOIN, RIGHT JOIN, SELF JOIN |
+| Subqueries | Single-row, Multi-row, Correlated |
+| CTEs | WITH Clause |
+| Window Functions | ROW_NUMBER, RANK, DENSE_RANK |
+| Analytical Functions | LAG, LEAD |
+| Conditional Logic | CASE, COALESCE |
+| Database Management | CREATE, ALTER, UPDATE |
+| Optimization | Indexing and Query Optimization |
+| Business Analytics | RFM and Customer Segmentation |
 
-\</details>
+</details>
 
 ---
 
@@ -316,7 +342,7 @@ The **E-Commerce Sales Performance Analysis** project demonstrates the practical
 
 Through data validation, relational joins, subqueries, CTEs, window functions, and analytical queries, the project provides insights into revenue performance, customer behavior, product profitability, and sales trends.
 
-It showcases practical SQL skills, analytical thinking, and the ability to translate business questions into meaningful data-driven insights.
+This project showcases practical SQL skills, analytical thinking, database management, and the ability to translate business questions into meaningful data-driven insights.
 
 ---
 
@@ -324,6 +350,6 @@ It showcases practical SQL skills, analytical thinking, and the ability to trans
 
 **Md Sajid Hussain**
 
-GitHub: [@mdsajidhussain0786](https://github.com/mdsajidhussain0786)
+[![GitHub](https://img.shields.io/badge/GitHub-mdsajidhussain0786-black?logo=github)](https://github.com/mdsajidhussain0786)
 
 **If you find this project useful, consider giving it a ⭐ on GitHub!**
